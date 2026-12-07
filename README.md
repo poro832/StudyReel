@@ -131,16 +131,14 @@ adb install -r C:/temp/studyreel_build/app/outputs/flutter-apk/app-debug.apk
 
 ### ✅ 완료
 - 온보딩 — 관심사 선택 (Wrap chip + 3개 이상 검증)
-- **인앱 Shorts 피드** — `error 152` 돌파, 소리 자동재생, 스와이프 시 다음 영상 자동재생
+- **인앱 Shorts 피드** — `error 152` 돌파, 소리 자동재생, 스와이프 시 다음 영상 자동재생, 9:16 풀스크린
 - **콘텐츠 큐레이션** — 학습 키워드 검색 + relevance 정렬로 예능 영상 배제
 - **새로고침 / 토픽 인지 캐시** — 새 카테고리·새로고침 = 새 영상 (Firestore 캐싱, 북마크 보존)
+- **Google 로그인 · 계정 기반 개인화** — 온보딩 1회, 시청 기록, 무한 스크롤
+- **Firestore 보안 규칙** — 로그인한 사용자는 자기 문서만 읽고 쓰기, 규칙 통합 테스트 4개
 - 탐색/검색 화면 · 프로필 + 학습 스트릭 (결정적 테스트 포함)
+- **E2E 플로우 테스트 + GitHub Actions CI**
 - 문서화 (setup/deploy/testing/architecture + ADR 5건)
-
-### 🔜 남은 과제
-- 피드 UI 9:16 풀화면 리디자인
-- Firestore 보안 규칙 강화 (현재 테스트 모드)
-- 자동 integration_test, Google 로그인 UI 연결(현재 `guest` UID 폴백)
 
 ---
 
